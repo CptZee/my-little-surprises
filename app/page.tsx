@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import ShareButton from "@/components/ShareButton";
 import { useState, useEffect } from "react";
 import SavedSurprises from "@/components/SavedSurprises";
@@ -96,19 +97,13 @@ export default function Home() {
       <div className="ambient ambient-two" aria-hidden="true">♡</div>
 
       <header className="topbar">
-        <a className="brand" href="/" aria-label="Daily Surprise home">
+        <Link className="brand" href="/" aria-label="Daily Surprise home">
           <span className="brand-mark">♡</span>
           <span>My Little <em>Surprises</em></span>
-        </a>
+        </Link>
 
         <div className="topbar-actions">
-          <SavedSurprises
-            onSelect={(surprise) => {
-              setMessage(surprise.message);
-              setSelected(surprise.category as Category);
-              setSaved(true);
-            }}
-          />
+          <SavedSurprises />
 
           <a
             className="saved-link note-link"
@@ -248,7 +243,7 @@ export default function Home() {
             </svg>
           </div>
 
-          <div className="art-caption">psst... you're AJ's favorite</div>
+          <div className="art-caption">psst... you&apos;re AJ&apos;s favorite</div>
         </div>
       </section>
 
