@@ -1,5 +1,7 @@
 # My Little Surprises ♡
 
+[![CI](https://github.com/CptZee/my-little-surprises/actions/workflows/portfolio-quality.yml/badge.svg?branch=master)](https://github.com/CptZee/my-little-surprises/actions/workflows/portfolio-quality.yml)
+
 *A little bit of magic. A lot of you.*
 
 A small, pastel-inspired website made to brighten someone's day, one thoughtful message at a time.
