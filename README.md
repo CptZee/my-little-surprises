@@ -1,6 +1,6 @@
 # My Little Surprises ♡
 
-[![CI](https://github.com/CptZee/my-little-surprises/actions/workflows/portfolio-quality.yml/badge.svg?branch=master)](https://github.com/CptZee/my-little-surprises/actions/workflows/portfolio-quality.yml)
+[![CI](https://github.com/CptZee/my-little-surprises/actions/workflows/portfolio-quality.yml/badge.svg?branch=master)](https://github.com/CptZee/my-little-surprises/actions/workflows/portfolio-quality.yml) [![TypeScript strict](https://img.shields.io/badge/TypeScript-strict-3178c6)](tsconfig.json) [![Next.js app](https://img.shields.io/badge/Next.js-app-000000)](package.json) [![Supabase backend](https://img.shields.io/badge/Supabase-backend-3fcf8e)](README.md)
 
 *A little bit of magic. A lot of you.*
 
