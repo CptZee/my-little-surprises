@@ -11,15 +11,9 @@ interface SavedSurprise {
     date: string;
 }
 
-interface SavedSurprisesProps {
-    onSelect?: (surprise: SavedSurprise) => void;
-}
-
 const STORAGE_KEY = "daily-surprises";
 
-export default function SavedSurprises({
-    onSelect,
-}: SavedSurprisesProps) {
+export default function SavedSurprises() {
     const [open, setOpen] = useState(false);
     const [messages, setMessages] = useState<SavedSurprise[]>([]);
 
@@ -98,7 +92,7 @@ export default function SavedSurprises({
                                 <Heart size={32} />
                                 <p>No saved surprises yet.</p>
                                 <span>
-                                    Save a message and it'll appear here!
+                                    Save a message and it&apos;ll appear here!
                                 </span>
                             </div>
                         ) : (
@@ -111,7 +105,7 @@ export default function SavedSurprises({
                                         </div>
 
                                         <p className="saved-card-message">
-                                            "{item.message}"
+                                            &quot;{item.message}&quot;
                                         </p>
 
                                         <div className="saved-card-actions">
